@@ -40,6 +40,7 @@ Curated by Victor Zho, founder of [Namefi](https://namefi.io) domains onchain an
 - DomScan | [domscan.net](https://domscan.net) | Domain availability, DNS, WHOIS/RDAP, SSL, subdomains, valuation & brand protection API + MCP server | DomScan | 2024-2026
 
 ## Domain Management
+- SiteWatcher | [github.com/NikKurkov/sitewatcher](https://github.com/NikKurkov/sitewatcher) | Self-hosted site and domain monitor (DNS/IP changes, RDAP registration expiry, TLS checks) | Nik Kurkov | 2025-2026
 - opensrs-python | [github.com/opensrs-py/opensrs](https://github.com/opensrs-py/opensrs) | OpenSRS API client | OpenSRS Community | 2012-2023
 - Enom API Client | [github.com/markcarver/enom-api](https://github.com/markcarver/enom-api) | Enom API client | Mark Carver | 2014-2023
 
