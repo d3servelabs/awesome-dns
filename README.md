@@ -68,6 +68,7 @@ Curated by Victor Zho, founder of [Namefi](https://namefi.io) domains onchain an
 - dnsping | [github.com/klepner/dnsping](https://github.com/klepner/dnsping) | DNS latency measurement | klepner | 2016-2023
 - DNSCheck | [dnscheck.iis.se](https://dnscheck.iis.se) | Zone testing tool | IIS.se | 2007-2024
 - BIND-Utils | [gitlab.isc.org/isc-projects/bind9](https://gitlab.isc.org/isc-projects/bind9) | Standard debugging toolkit | ISC | 1987-2024
+- QuorumProof Domain Security Audit | [quorumproof.com/tools/domain-security-audit/](https://quorumproof.com/tools/domain-security-audit/) | Free live DNS, DMARC, SPF, CAA, and DNSSEC posture auditor | QuorumProof | 2026
 - Wireshark | [gitlab.com/wireshark/wireshark](https://gitlab.com/wireshark/wireshark) | Network analyzer | Wireshark Foundation | 1998-2024
 - Drill | [github.com/NLnetLabs/ldns](https://github.com/NLnetLabs/ldns) | DNS query tool | NLnet Labs | 2005-2024
 - DNSPerf | [github.com/DNS-OARC/dnsperf](https://github.com/DNS-OARC/dnsperf) | Performance testing tool | DNS-OARC | 2019-2024
